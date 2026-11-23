@@ -13,6 +13,18 @@ class starter {
         System.out.println("Please enter a difficulty level: 1, 2, or 3");
         int diff = sc.nextInt();
         sc.nextLine();
+        String [] textColor = new String[1000];
+        String [] actualColor = new String[1000];
+        String [] backgroundColor = new String[1000];
+        String [] actualbackground = new String[1000];
+        String [] setwords = new String[1000];
+        int wordcheck = 1;
+        int b = 0;
+        int e = 0;
+        int f = 0;
+        int g = 0;
+        String typed = null;
+        boolean correct = true;
 
         /* 
             Basics of the game:
@@ -24,17 +36,108 @@ class starter {
         */
 
         //  Given the Colors class, use the following method calls to help this program.
-        Colors.print("Test 1");         // This prints out the value given without a new line   
-        Colors.println("Test 2");       // This prints out the value given then a new line
-        Colors.print("Test 3", "BRIGHT_Red");       // 2 String parameters: Value, Color of text
-        Colors.println("Test 4", "BRIGHT_Red");     // 2 String parameters: Value, Color of text WITH a new line after
-        Colors.print("Test 5", "BRIGHT_Red", "BG_Blue");         // 3 String parameters: Value, Color of text, Color of background
-        Colors.println("Test 6", "BRIGHT_Red", "BG_Blue");       // 3 String parameters: Value, Color of text, Color of background WITH a new line after
+        // Colors.print("Test 1");         // This prints out the value given without a new line   
+        // Colors.println("Test 2");       // This prints out the value given then a new line
+        // Colors.print("Test 3", "BRIGHT_Red");       // 2 String parameters: Value, Color of text
+        // Colors.println("Test 4", "BRIGHT_Red");     // 2 String parameters: Value, Color of text WITH a new line after
+        // Colors.print("Test 5", "BRIGHT_Red", "BG_Blue");         // 3 String parameters: Value, Color of text, Color of background
+        // Colors.println("Test 6", "BRIGHT_Red", "BG_Blue");       // 3 String parameters: Value, Color of text, Color of background WITH a new line after
         // Notice: for the colors, you must concatenate "BRIGHT_" or "BG_" to the input parameter to get the bright or background versions of the colors.
 
         // Feel free to comment out the test code above when you start your assignment
 
         if(diff == 1){
+            System.out.println("--------------------------------------");
+            while(true){
+                for(b = 0; b<wordcheck; b++){
+                    setwords[b] = getColorWord();
+                    System.out.println(setwords[b]);
+                }
+                System.out.println("--------------------------------------");
+                System.out.println("Memorize the phrase above!");
+                System.out.print("You have : ");
+                delay(5);
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println("Type the words in the correct order!");
+                correct = true;
+                for(e = 0; e<wordcheck; e++){
+                    typed = sc.nextLine();
+                    if(!typed.equalsIgnoreCase(setwords[e])){
+                        correct = false;
+                    }
+                }
+                if(correct == true){
+                    wordcheck++;
+                    System.out.println();
+                    System.out.println("--------------------------------------");
+                    System.out.println("You got it! Onto the next level!");
+                }
+                else if(correct == false){
+                    System.out.println("You got it wrong! Try again!");
+                    System.out.print("WORDS: ");
+                        for(f = 0; f<wordcheck; f++){
+                            System.out.print(setwords[f]);
+                            System.out.print(" ");
+                        }
+                    break;
+                }
+            }
+
+
             /*
                 Difficulty level 1:
                     The user will receive a series of colors as words (ex. "Red", "Blue", "Green", etc.)
@@ -60,6 +163,145 @@ class starter {
 
         }
         else if(diff == 2){
+            int random = (int)(Math.random()*2+1);
+            System.out.println("--------------------------------------");
+            while(true){
+                for(b = 0; b<wordcheck; b++){
+                    actualColor[b] = RandomColor();
+                    textColor[b] = Colors.getColor(actualColor[b]);
+                    setwords[b] = getColorWord();
+                    System.out.println(textColor[b] + setwords[b]+"\u001B[0m");
+                }
+                System.out.println("--------------------------------------");
+                System.out.println("Memorize the phrase above!");
+                System.out.print("You have : ");
+                delay(5);
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                if(random == 1){
+                System.out.println("Type the TEXT in the correct order!");
+                correct = true;
+                for(e = 0; e<wordcheck; e++){
+                    typed = sc.nextLine();
+                    if(!typed.equalsIgnoreCase(setwords[e])){
+                        correct = false;
+                    }
+                }
+                if(correct == true){
+                    wordcheck++;
+                    System.out.println();
+                    System.out.println("--------------------------------------");
+                    System.out.println("You got it! Onto the next level!");
+                }
+                else if(correct == false){
+                    System.out.println("You got it wrong! Try again!");
+                    System.out.print("WORDS: ");
+                        for(f = 0; f<wordcheck; f++){
+                            System.out.print(setwords[f]);
+                            System.out.print(" ");
+                        }
+                    break;
+                }
+                }
+                else if(random == 2){
+                    correct = true;
+                    System.out.println("Type the text COLORS in the correct order!");
+                    for(e = 0; e<wordcheck; e++){
+                    typed = sc.nextLine();
+                    if(!typed.equalsIgnoreCase(actualColor[e])){
+                        correct = false;
+                    }
+                }
+                if(correct == true){
+                    wordcheck++;
+                    System.out.println();
+                    System.out.println("--------------------------------------");
+                    System.out.println("You got it! Onto the next level!");
+                }
+                else if(correct == false){
+                    System.out.println("You got it wrong! Try again!");
+                    System.out.print("WORDS: ");
+                    for(f = 0; f<wordcheck; f++){
+                            System.out.print(setwords[f]);
+                            System.out.print(" ");
+                        }
+                    System.out.println();
+                    System.out.print("COLORS: ");
+                    for(f = 0; f<wordcheck; f++){
+                        if(actualColor[f].equalsIgnoreCase("Purple")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,6)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Red")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,3)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Green")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,5)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Yellow")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,6)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Blue")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,4)).toLowerCase());
+                        }
+                        System.out.print(actualColor[f] + " ");
+                    }
+                    break;
+                }
+                }
+            }
             /*
                 Difficulty level 2:
                     This should act the same as difficulty level 1 with the following changes:
@@ -72,6 +314,213 @@ class starter {
 
         }
         else if(diff == 3){
+            int random = (int)(Math.random()*3+1);
+            System.out.println("--------------------------------------");
+            while(true){
+                for(b = 0; b<wordcheck; b++){
+                    actualbackground[b] = RandomColor();
+                    actualColor[b] = RandomColor();
+                    backgroundColor[b] = Colors.getBackground(actualbackground[b]);
+                    textColor[b] = Colors.getColor(actualColor[b]);
+                    setwords[b] = getColorWord();
+                    System.out.println(backgroundColor[b] + textColor[b] + setwords[b]+"\u001B[0m");
+                }
+                System.out.println("--------------------------------------");
+                System.out.println("Memorize the phrase above!");
+                System.out.print("You have : ");
+                delay(5);
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                System.out.println();
+                if(random == 1){
+                correct = true;
+                System.out.println("Type the TEXT in the correct order!");
+                for(e = 0; e<wordcheck; e++){
+                    typed = sc.nextLine();
+                    if(!typed.equalsIgnoreCase(setwords[e])){
+                        correct = false;
+                    }
+                }
+                if(correct == true){
+                    wordcheck++;
+                    System.out.println();
+                    System.out.println("--------------------------------------");
+                    System.out.println("You got it! Onto the next level!");
+                }
+                else if(correct == false){
+                    System.out.println("You got it wrong! Try again!");
+                    System.out.print("WORDS: ");
+                        for(f = 0; f<wordcheck; f++){
+                            System.out.print(setwords[f]);
+                            System.out.print(" ");
+                        }
+                    break;
+                }
+                }
+                else if(random == 2){
+                    correct = true;
+                    System.out.println("Type the text COLORS in the correct order!");
+                    for(e = 0; e<wordcheck; e++){
+                    typed = sc.nextLine();
+                    if(!typed.equalsIgnoreCase(actualColor[e])){
+                        correct = false;
+                    }
+                }
+                if(correct == true){
+                    wordcheck++;
+                    System.out.println();
+                    System.out.println("--------------------------------------");
+                    System.out.println("You got it! Onto the next level!");
+                }
+                else if(correct == false){
+                    System.out.println("You got it wrong! Try again!");
+                    System.out.print("WORDS: ");
+                    for(f = 0; f<wordcheck; f++){
+                            System.out.print(setwords[f]);
+                            System.out.print(" ");
+                        }
+                    System.out.println();
+                    System.out.print("COLORS: ");
+                    for(f = 0; f<wordcheck; f++){
+                        if(actualColor[f].equalsIgnoreCase("Purple")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,6)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Red")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,3)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Green")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,5)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Yellow")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,6)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Blue")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,4)).toLowerCase());
+                        }
+                        System.out.print(actualColor[f] + " ");
+                    }
+                    break;
+                }
+                }
+                else if(random == 3){
+                    correct = true;
+                    System.out.println("Type the background color!");
+                    for(e = 0; e<wordcheck; e++){
+                    typed = sc.nextLine();
+                    if(!typed.equalsIgnoreCase(actualbackground[e])){
+                        correct = false;
+                    }
+                }
+                if(correct == true){
+                    wordcheck++;
+                    System.out.println();
+                    System.out.println("--------------------------------------");
+                    System.out.println("You got it! Onto the next level!");
+                }
+                else if(correct == false){
+                    System.out.println("You got it wrong! Try again!");
+                    System.out.print("WORDS: ");
+                    for(f = 0; f<wordcheck; f++){
+                            System.out.print(setwords[f]);
+                            System.out.print(" ");
+                        }
+                    System.out.println();
+                    System.out.print("COLORS: ");
+                    for(f = 0; f<wordcheck; f++){
+                        if(actualColor[f].equalsIgnoreCase("Purple")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,6)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Red")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,3)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Green")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,5)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Yellow")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,6)).toLowerCase());
+                        }
+                        else if(actualColor[f].equalsIgnoreCase("Blue")){
+                            actualColor[f] = actualColor[f].substring(0,1) + ((actualColor[f].substring(1,4)).toLowerCase());
+                        }
+                        System.out.print(actualColor[f] + " ");
+                    }
+                    System.out.println();
+                    System.out.print("Background Colors: ");
+                    for(f = 0; f<wordcheck; f++){
+                        System.out.print("\u001B[0m");
+                        if(actualbackground[f].equalsIgnoreCase("Purple")){
+                            actualbackground[f] = actualbackground[f].substring(0,1) + ((actualbackground[f].substring(1,6)).toLowerCase());
+                        }
+                        else if(actualbackground[f].equalsIgnoreCase("Red")){
+                            actualbackground[f] = actualbackground[f].substring(0,1) + ((actualbackground[f].substring(1,3)).toLowerCase());
+                        }
+                        else if(actualbackground[f].equalsIgnoreCase("Green")){
+                            actualbackground[f] = actualbackground[f].substring(0,1) + ((actualbackground[f].substring(1,5)).toLowerCase());
+                        }
+                        else if(actualbackground[f].equalsIgnoreCase("Yellow")){
+                            actualbackground[f] = actualbackground[f].substring(0,1) + ((actualbackground[f].substring(1,6)).toLowerCase());
+                        }
+                        else if(actualbackground[f].equalsIgnoreCase("Blue")){
+                            actualbackground[f] = actualbackground[f].substring(0,1) + ((actualbackground[f].substring(1,4)).toLowerCase());
+                        }
+                        System.out.print(actualbackground[f] + " ");
+                    }
+                    break;
+                }
+                }
+            }
             /*
                 Difficulty level 3:
                     This should act the same as difficulty level 2 with the following changes:
@@ -109,6 +558,18 @@ class starter {
             default: return "White";
         }
     }
+    public static String RandomColor(){
+        int rand = (int)(Math.random()*5);
+        switch (rand){
+            case 0: return "PURPLE";
+            case 1: return "RED";
+            case 2: return "GREEN";
+            case 3: return "YELLOW";
+            case 4: return "BLUE";
+            default: return "WHITE";
+        }
+    }
+
 
     // This method can be called to delay for a certain number of seconds.
     // The parameter count represents the number of seconds to delay.
