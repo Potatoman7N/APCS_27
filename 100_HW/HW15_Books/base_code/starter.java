@@ -55,13 +55,14 @@ class starter {
 				String checktext = sc.nextLine();
 				System.out.println("There are " + checksArray(arr, checktext) + " accounts of the word/phrase " + "\"" + checktext + "\"" + " found in the text");
 			}
+			else if(choice.equalsIgnoreCase("common")){
+				System.out.println("The most common word is " + mostCommon(arr));
+			}
 			// Your code goes here.
 
 			System.out.println("----------");
 		}
 	}
-
-
 	/* ---------------------------------------------------------------------------------------
 		The printsArray method prints the entire array given.
 	*/
@@ -121,17 +122,19 @@ class starter {
 		Do this one last!
 	*/
 	public static String mostCommon(String[] arr){
-		int [] brr = new int[10000];
+		int [] brr = new int[arr.length];
 		String common = null;
+		int commonnumber = Integer.MIN_VALUE;
 		for(int i = 0; i<arr.length; i++){
 			brr[i] = checksArray(arr, arr[i]);
 		}
 		for(int c = 0; c<arr.length; c++){
-			if(brr[c] > brr[c]){
-				common = arr[i];
+			if(brr[c] > commonnumber){
+				commonnumber = brr[c];
+				common = arr[c];
 			}
 		}
-		return "";	// Dummy value, delete when needed.
+		return common;	// Dummy value, delete when needed.
 	}
 
 
