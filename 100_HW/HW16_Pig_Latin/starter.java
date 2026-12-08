@@ -8,7 +8,7 @@ class starter {
    public static String translateSentence(String a){
          String First = a.substring(0,1);
          String Second = a.substring(1,2);
-      for(int b = 0; b<a.length(); b++){
+      while(a.indexOf(" ") > -1){
          if(a.indexOf(" ")){
             a = a.substring(0, a.indexOf(" "));
             First = a.substring(0,1);
